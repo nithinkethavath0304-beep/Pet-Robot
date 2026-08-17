@@ -18,8 +18,8 @@
 // --- Station Mode Configuration (Optional) ---
 // Set these to connect to your home/office WiFi network
 // Leave NETWORK_SSID empty to disable station mode
-#define NETWORK_SSID "NITHIN"  // Your WiFi network name
-#define NETWORK_PASS "Nithin@0304"  // Your WiFi password
+#define NETWORK_SSID "Give Network Name"  // Your WiFi network name
+#define NETWORK_PASS "Password"  // Your WiFi password
 #define ENABLE_NETWORK_MODE true  // Set to true to enable network connection attempts
 
 #define SCREEN_WIDTH 128
